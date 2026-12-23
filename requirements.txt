@@ -1,0 +1,15 @@
+jupyter
+requests
+pandas
+pypdf
+reportlab
+python-docx
+beautifulsoup4
+nltk
+wordcloud
+matplotlib
+pyspellchecker
+simplemma
+scikit-learn
+textblob
+gensim
